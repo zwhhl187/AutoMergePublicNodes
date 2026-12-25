@@ -137,3 +137,22 @@ proxies:
   port: 5555
   server: 8.216.17.189
   type: ss
+- name: 🇯🇵JP_2|1.4MB/s
+  port: 443
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  sni: fan.571589.xyz
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- auth: 21a94b87-449a-4542-8537-af5f97599d5b
+  name: 🇯🇵 日本 | JPN
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  port: 33000
+  ports: 33000-39000
+  server: hy2.kipfel.dev
+  skip-cert-verify: true
+  sni: hy2.kipfel.dev
+  type: hysteria2
+  udp: true
