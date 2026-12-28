@@ -110,30 +110,6 @@ proxies:
   type: hysteria
   udp: true
   up: 11
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇫🇷FR_3|3.5MB/s
-  password: CiK7coMJSTGbfhRFYJGCDJQM
-  port: 21402
-  server: eu1.px.enzonic.com
-  skip-cert-verify: false
-  sni: eu1.px.enzonic.com
-  type: trojan
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷FR_4|1.2MB/s
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
-  skip-cert-verify: true
-  type: hysteria
-  up: 11
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196

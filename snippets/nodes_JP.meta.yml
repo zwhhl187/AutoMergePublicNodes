@@ -122,28 +122,12 @@ proxies:
   sni: www.mihoyo.com
   type: anytls
   udp: true
-- name: 🇯🇵JP_1|3.3MB/s
+- name: 🇯🇵JP_1|5.2MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: chrome
-  name: 🇯🇵JP_2|1.7MB/s
-  network: ws
-  port: 443
-  server: x.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/39.0.2171.95 Safari/537.36
-    path: ''
-  xudp: true
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

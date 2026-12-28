@@ -74,76 +74,6 @@ proxies:
   port: 19999
   server: 151.242.31.117
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 5
-  port: 1270
-  server: 64.204.147.80
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
-  name: 🇩🇪 德国 | DEU 14
-  obfs: salamander
-  obfs-password: 3EVwb0oCVHdstdqF
-  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
-  port: 8444
-  server: 89.163.239.238
-  skip-cert-verify: true
-  sni: vpn.local
-  type: hysteria2
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 俄罗斯 | RUS
-  port: 1270
-  server: 136.176.124.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US_speednode_0170
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_6|2.3MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: DK_speednode_0013
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_8|2.9MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - client-fingerprint: chrome
   http-opts:
     headers:
@@ -192,6 +122,17 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
+  name: 🇩🇪 德国 | DEU 5
+  port: 1270
+  server: 64.204.147.80
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 🇩🇪 德国 | DEU 6
   port: 1270
   server: 151.242.31.125
@@ -201,6 +142,21 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: xhttp
+  port: 443
+  server: 177.3.254.154
+  servername: vector.yoopiyo.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
+  xhttp-opts:
+    host: vector.yoopiyo.ru
+    mode: packet-up
+    path: /api/cart/sync/
+    sc-max-each-post-bytes: 262144
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 8
@@ -257,6 +213,17 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- auth: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  name: 🇩🇪 德国 | DEU 14
+  obfs: salamander
+  obfs-password: 3EVwb0oCVHdstdqF
+  password: capadm541bb988:fWmRfOcUWJW7wS1SGhbAI1wv
+  port: 8444
+  server: 89.163.239.238
+  skip-cert-verify: true
+  sni: vpn.local
+  type: hysteria2
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #14'
   password: X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=
