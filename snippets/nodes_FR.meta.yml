@@ -111,31 +111,6 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷FR_1|1.0MB/s
-  port: 36699
-  protocol: udp
-  server: 163.172.117.163
-  skip-cert-verify: true
-  type: hysteria
-  up: 11
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  name: 🇫🇷FR_2|1.6MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 11
 - auth: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
   name: '🇫🇷 法国 | FRA #2'
   password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
@@ -145,12 +120,11 @@ proxies:
   sni: fr.static-s3.org
   tls: false
   type: hysteria2
-  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: github.com/Alvin9999-newpac/fanqiang
   down: '20'
-  name: 🇫🇷FR_4|1.1MB/s
+  name: 🇫🇷FR_3|1006KB/s
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true

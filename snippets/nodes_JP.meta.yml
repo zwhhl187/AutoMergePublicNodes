@@ -134,7 +134,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_2|2.1MB/s
+  name: 🇯🇵JP_3|1.1MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -144,8 +144,8 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
-- name: 🇯🇵JP_1|4.9MB/s
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491
+- name: 🇯🇵JP_2|4.9MB/s
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true

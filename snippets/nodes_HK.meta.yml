@@ -23,7 +23,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇭🇰HK_1|2.6MB/s
+  name: 🇭🇰HK_1|1.2MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
@@ -33,14 +33,7 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
-- name: 🇭🇰HK_2|2.1MB/s
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  skip-cert-verify: true
-  type: socks5
-  username: socks
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
 - name: 🇭🇰 香港 | HKG
   password: 05e07026-0e23-408e-bb70-aad38c6a7a66
   port: 51305

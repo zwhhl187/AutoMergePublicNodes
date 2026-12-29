@@ -126,7 +126,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇸🇬SG_1|1.2MB/s
+  name: 🇸🇬SG_1|1.1MB/s
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
